@@ -1,4 +1,4 @@
-import aiohttp, asyncio, json
+import aiohttp, asyncio, json, os
 from pathlib import Path
 
 BASE = 'https://api.xinjianya.top/v1'
